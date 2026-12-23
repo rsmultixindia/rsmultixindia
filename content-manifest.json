@@ -1,0 +1,433 @@
+{
+  "generatedAt": "2026-12-23",
+  "counts": {
+    "services": 9,
+    "packages": 7,
+    "products": 7,
+    "training": 5,
+    "projects": 4,
+    "blogs": 7,
+    "careers": 3
+  },
+  "items": [{
+          "module": "services",
+          "title": "Website Development",
+          "url": "/services/website-development/",
+          "category": "Web Development",
+          "filePath": "content/services/website-development.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "services",
+          "title": "Custom Software, CRM, ERP & Inventory Automation",
+          "url": "/services/software-crm-erp-automation/",
+          "category": "Software & Automation",
+          "filePath": "content/services/software-crm-erp-automation.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "services",
+          "title": "Mobile App Development",
+          "url": "/services/mobile-app-development/",
+          "category": "Software & Automation",
+          "filePath": "content/services/mobile-app-development.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "services",
+          "title": "E-commerce Development",
+          "url": "/services/ecommerce-development/",
+          "category": "Web Development",
+          "filePath": "content/services/ecommerce-development.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "services",
+          "title": "Technical SEO & AI Search Optimization (GEO / AEO)",
+          "url": "/services/seo-and-ai-search/",
+          "category": "SEO & Marketing",
+          "filePath": "content/services/seo-and-ai-search.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "services",
+          "title": "Digital Marketing & Social Media Marketing",
+          "url": "/services/digital-and-social-marketing/",
+          "category": "SEO & Marketing",
+          "filePath": "content/services/digital-and-social-marketing.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "services",
+          "title": "Graphic Design, Logo Design & UI/UX Design",
+          "url": "/services/graphic-logo-uiux-design/",
+          "category": "Design & Branding",
+          "filePath": "content/services/graphic-logo-uiux-design.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "services",
+          "title": "IT Hardware Setup & Technical Support",
+          "url": "/services/it-hardware-and-support/",
+          "category": "IT & Printing",
+          "filePath": "content/services/it-hardware-and-support.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "services",
+          "title": "Commercial Printing & Signage Solutions",
+          "url": "/services/printing-and-signage/",
+          "category": "IT & Printing",
+          "filePath": "content/services/printing-and-signage.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "packages",
+          "title": "Business Website Launch Package",
+          "url": "/packages/business-website-package/",
+          "category": "Business Website Packages",
+          "filePath": "content/packages/business-website-package.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "packages",
+          "title": "E-commerce Catalog & Storefront Package",
+          "url": "/packages/ecommerce-package/",
+          "category": "E-commerce Packages",
+          "filePath": "content/packages/ecommerce-package.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "packages",
+          "title": "Technical SEO, GEO & AEO Visibility Package",
+          "url": "/packages/seo-package/",
+          "category": "SEO Packages",
+          "filePath": "content/packages/seo-package.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "packages",
+          "title": "Digital Marketing & Local Reach Package",
+          "url": "/packages/digital-marketing-package/",
+          "category": "Digital Marketing Packages",
+          "filePath": "content/packages/digital-marketing-package.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "packages",
+          "title": "Brand Identity & Stationery Package",
+          "url": "/packages/branding-package/",
+          "category": "Branding Packages",
+          "filePath": "content/packages/branding-package.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "packages",
+          "title": "Office IT & Hardware Maintenance Package",
+          "url": "/packages/it-service-package/",
+          "category": "IT Service Packages",
+          "filePath": "content/packages/it-service-package.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "packages",
+          "title": "Institutional & Team Skill Training Package",
+          "url": "/packages/training-package/",
+          "category": "Training Packages",
+          "filePath": "content/packages/training-package.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "products",
+          "title": "Business Desktops & Office Workstations",
+          "url": "/products/desktop-workstations/",
+          "category": "Computers & Laptops",
+          "filePath": "content/products/desktop-workstations.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "products",
+          "title": "Business & Student Laptops",
+          "url": "/products/business-laptops/",
+          "category": "Computers & Laptops",
+          "filePath": "content/products/business-laptops.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "products",
+          "title": "Computer Accessories & Peripherals",
+          "url": "/products/computer-accessories/",
+          "category": "Networking & Gear",
+          "filePath": "content/products/computer-accessories.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "products",
+          "title": "Office & Commercial Printing Machines",
+          "url": "/products/printing-machines/",
+          "category": "Printers & Plotters",
+          "filePath": "content/products/printing-machines.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "products",
+          "title": "Vinyl Cutting Plotters",
+          "url": "/products/cutting-plotters/",
+          "category": "Printers & Plotters",
+          "filePath": "content/products/cutting-plotters.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "products",
+          "title": "Networking Equipment & Office IT Infrastructure",
+          "url": "/products/networking-equipment/",
+          "category": "Networking & Gear",
+          "filePath": "content/products/networking-equipment.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "products",
+          "title": "Office Equipment & Printing Supplies",
+          "url": "/products/office-printing-supplies/",
+          "category": "Printers & Plotters",
+          "filePath": "content/products/office-printing-supplies.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "training",
+          "title": "Computer Fundamentals, Office Applications & Accounting",
+          "url": "/training/computer-fundamentals-office-accounting/",
+          "category": "Foundation & Office IT",
+          "filePath": "content/training/computer-fundamentals-office-accounting.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "training",
+          "title": "Graphic Design & Multimedia Production",
+          "url": "/training/graphic-design-multimedia/",
+          "category": "Design & Creative",
+          "filePath": "content/training/graphic-design-multimedia.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "training",
+          "title": "Web Development, Programming, Database & Advanced IT",
+          "url": "/training/web-development-programming-database/",
+          "category": "Software & Web Engineering",
+          "filePath": "content/training/web-development-programming-database.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "training",
+          "title": "Digital Marketing & Technical SEO (GEO / AEO)",
+          "url": "/training/digital-marketing-seo/",
+          "category": "Marketing & Growth",
+          "filePath": "content/training/digital-marketing-seo.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "training",
+          "title": "Business Skills & Practical Office IT Operations",
+          "url": "/training/business-skills-it-operations/",
+          "category": "Business & Operations",
+          "filePath": "content/training/business-skills-it-operations.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "projects",
+          "title": "RSMultiXIndia GitHub-Powered Static Web & Content Platform",
+          "url": "/projects/rsmultixindia-github-web-platform/",
+          "category": "Web Architecture",
+          "filePath": "content/projects/rsmultixindia-github-web-platform.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "projects",
+          "title": "Retail Inventory & Billing Workflow Architecture",
+          "url": "/projects/retail-inventory-billing-architecture/",
+          "category": "Software & Automation",
+          "filePath": "content/projects/retail-inventory-billing-architecture.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "projects",
+          "title": "Local Technical SEO, GEO & AEO Blueprint",
+          "url": "/projects/local-technical-seo-geo-aeo-blueprint/",
+          "category": "SEO & AI Search",
+          "filePath": "content/projects/local-technical-seo-geo-aeo-blueprint.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "projects",
+          "title": "Commercial Print & Vinyl Signage Workstation Setup",
+          "url": "/projects/commercial-print-signage-setup/",
+          "category": "Hardware & Printing",
+          "filePath": "content/projects/commercial-print-signage-setup.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": ""
+        },{
+          "module": "blogs",
+          "title": "Why Static Eleventy Websites on GitHub Pages Work for Small Businesses",
+          "url": "/blog/static-eleventy-github-pages-business-websites/",
+          "category": "Web Architecture",
+          "filePath": "content/blogs/static-eleventy-github-pages-business-websites.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": "2026-12-23T00:00:00.000Z"
+        },{
+          "module": "blogs",
+          "title": "Technical SEO, GEO & AEO Checklist for Businesses in Ranchi",
+          "url": "/blog/technical-seo-geo-aeo-checklist-ranchi/",
+          "category": "SEO & AI Search",
+          "filePath": "content/blogs/technical-seo-geo-aeo-checklist-ranchi.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": "2026-12-23T00:00:00.000Z"
+        },{
+          "module": "blogs",
+          "title": "How Small Retailers Can Organize Billing and Inventory Workflows",
+          "url": "/blog/small-retailers-billing-inventory-workflows/",
+          "category": "Business IT",
+          "filePath": "content/blogs/small-retailers-billing-inventory-workflows.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": "2026-12-20T00:00:00.000Z"
+        },{
+          "module": "blogs",
+          "title": "Buying Guide for Commercial Printers and Vinyl Cutting Plotters",
+          "url": "/blog/buying-guide-printers-vinyl-cutting-plotters/",
+          "category": "Hardware & Printing",
+          "filePath": "content/blogs/buying-guide-printers-vinyl-cutting-plotters.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": "2026-12-18T00:00:00.000Z"
+        },{
+          "module": "blogs",
+          "title": "Second Generation UI Principles for Fast Corporate Websites",
+          "url": "/blog/second-generation-ui-principles-corporate-websites/",
+          "category": "Web Architecture",
+          "filePath": "content/blogs/second-generation-ui-principles-corporate-websites.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": "2026-12-15T00:00:00.000Z"
+        },{
+          "module": "blogs",
+          "title": "How Coaching Institutes Can Structure Course Pages for Student Discovery",
+          "url": "/blog/coaching-institutes-course-pages-seo/",
+          "category": "SEO & AI Search",
+          "filePath": "content/blogs/coaching-institutes-course-pages-seo.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": "2026-12-12T00:00:00.000Z"
+        },{
+          "module": "blogs",
+          "title": "GitHub Repository Security Hygiene for Static Business Websites",
+          "url": "/blog/github-repository-security-hygiene-static-sites/",
+          "category": "Web Architecture",
+          "filePath": "content/blogs/github-repository-security-hygiene-static-sites.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": "2026-12-10T00:00:00.000Z"
+        },{
+          "module": "careers",
+          "title": "Web Development & Static Frontend Intern",
+          "url": "/careers/web-development-intern/",
+          "category": "Internships",
+          "filePath": "content/careers/web-development-intern.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": "2026-12-23T00:00:00.000Z"
+        },{
+          "module": "careers",
+          "title": "Graphic Design & Digital Marketing Associate",
+          "url": "/careers/graphic-design-marketing-associate/",
+          "category": "Creative & Marketing",
+          "filePath": "content/careers/graphic-design-marketing-associate.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": "2026-12-23T00:00:00.000Z"
+        },{
+          "module": "careers",
+          "title": "IT Hardware & Field Support Technician",
+          "url": "/careers/it-hardware-support-technician/",
+          "category": "IT Hardware & Support",
+          "filePath": "content/careers/it-hardware-support-technician.md",
+          "hasSeoTitle": true,
+          "hasSeoDescription": true,
+          "hasImageAlt": true,
+          "updatedDate": "2026-12-23T00:00:00.000Z"
+        }]
+}

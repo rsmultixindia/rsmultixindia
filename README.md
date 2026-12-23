@@ -1,57 +1,24 @@
-# RSMultiXIndia — GitHub-Powered Static Website & Content Platform
+# RSMultiXIndia — Simple Static Frontend Website
 
-**Canonical Website:** [https://rsmultixindia.com](https://rsmultixindia.com)  
+**Website:** https://rsmultixindia.com  
 **Founder:** Ritesh Kumar Soni  
 **Location:** Ratu, Ranchi, Jharkhand – 835222, India  
-**WhatsApp / Phone:** +91 70042 70485  
-**Email:** [rsmultixindia@gmail.com](mailto:rsmultixindia@gmail.com)  
-**Brand Message:** *"Learn, Build, Grow with Us."* • *We Build • We Install • We Promote • We Support • We Train*
+**WhatsApp:** +91 70042 70485  
+**Email:** rsmultixindia@gmail.com  
 
----
+## Run Locally Without Any Server
+Open `index.html` directly in Chrome, Edge, or any modern browser. All pages, navigation menus, category filters, site search, blog pagination, and enquiry form validation work directly on your computer without Node.js or a local server.
 
-## Overview
-
-RSMultiXIndia is a lightweight, responsive, SEO-ready, and Git-versioned static business website platform built with **Eleventy (11ty)**, **Second Generation UI**, **Vanilla JavaScript**, **sharp** image optimization, and **GitHub Actions + GitHub Pages**.
-
-### Why Eleventy (11ty)?
-After evaluating Eleventy, Astro static output, Hugo, and Jekyll:
-- **Eleventy** requires zero client-side JavaScript framework runtime, outputs clean HTML5/CSS3/Vanilla JS, runs directly on Node.js (`>=20`), supports Markdown + YAML/JSON data cascades natively, and pairs cleanly with automated CI validation.
-- Hugo requires a Go/Hugo binary; Jekyll requires Ruby/Bundler; Astro adds component-framework overhead unnecessary for a text-first Second Generation corporate site.
-
-### Modules Included
-- **Core Pages:** Home (`/`), About Us (`/about/`), Contact Us (`/contact/`), FAQs (`/faq/`), Testimonials Standards (`/testimonials/`), Search (`/search/`), Read-Only Content Studio (`/admin/`), Custom `404.html`
-- **Legal & Policy Pages:** Privacy Policy, Terms and Conditions, Cancellation Policy, Refund Policy, Disclaimer
-- **Business Modules:** Services (`/services/`), Packages (`/packages/`), IT & Printing Products (`/products/`), Training & Courses (`/training/`), Projects Portfolio (`/projects/`), Blog & Technical Guides (`/blog/` with pagination, categories, tags, TOC, reading time, prev/next, related posts), Careers & Internships (`/careers/`)
-
----
-
-## Quick Start
-
-```bash
-npm install
-npm run dev      # Build and watch locally at http://localhost:8080
-npm run build    # Optimize images/favicons, build _site/, minify CSS/JS
-npm test         # Content schema + build + HTML + SEO + links + images + security
-```
-
----
+## Deploy Live on GitHub Pages (Deploy From a Branch)
+1. Upload these files to your GitHub repository (`main` branch).
+2. Open **Settings → Pages → Build and deployment → Source**.
+3. Select **Deploy from a branch**.
+4. Choose Branch: **`main`** and Folder: **`/ (root)`**, then click **Save**.
+5. Under **Custom domain**, enter `rsmultixindia.com` and enable **Enforce HTTPS** once DNS verifies.
 
 ## Project Structure
-
-- `content/` — Git-versioned Markdown modules (`services`, `packages`, `products`, `training`, `projects`, `blogs`, `careers`)
-- `src/_layouts/`, `src/_includes/`, `src/_data/`, `src/pages/`, `src/styles/`, `src/scripts/` — Eleventy templates, Second Generation UI CSS, and Vanilla JS
-- `public/` — Static root assets (`CNAME`, `.nojekyll`, `robots.txt`, `llms.txt`, `manifest.json`, `brand/`, `images/`, `favicon/`)
-- `admin/` — Decap CMS `config.yml` (Option A) alongside read-only `/admin/` inventory
-- `scripts/` — Build asset optimization, post-build minification, and CI validators
-- `.github/` — GitHub Actions CI/CD workflows, Dependabot, Issue Templates, and PR Template
-- `documentation/` — Deployment, Content Management, SEO/GEO/AEO, Security, Apache `.htaccess.example`, and QA Report
-
----
-
-## Documentation Index
-
-- [Deployment Guide](documentation/DEPLOYMENT_GUIDE.md)
-- [Content Management Guide](documentation/CONTENT_MANAGEMENT_GUIDE.md)
-- [SEO & AI Visibility Guide](documentation/SEO_AI_VISIBILITY_GUIDE.md)
-- [Security Guide](documentation/SECURITY_GUIDE.md)
-- [QA Report](documentation/QA_REPORT.md)
+- `index.html`, `404.html` — Homepage and custom 404 page
+- `about/`, `services/`, `packages/`, `products/`, `training/`, `projects/`, `blog/`, `careers/`, `contact/`, `faq/`, `testimonials/`, `search/` — Clean static HTML pages
+- `privacy-policy/`, `terms-and-conditions/`, `cancellation-policy/`, `refund-policy/`, `disclaimer/` — Legal policy pages
+- `assets/` — `css/main.css`, `js/main.js`, `js/site-data.js`, `brand/`, `favicon/`, `images/`
+- `CNAME`, `.nojekyll`, `robots.txt`, `sitemap.xml`, `llms.txt`, `manifest.json` — GitHub Pages & SEO files
