@@ -1,0 +1,14 @@
+name: SEO / GEO / AEO Issue
+description: Report metadata, canonical, sitemap, or JSON-LD structured data improvements.
+labels: ["seo"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Target URL
+  - type: textarea
+    id: details
+    attributes:
+      label: SEO / Structured Data Observation
+    validations:
+      required: true

@@ -1,0 +1,125 @@
+---
+layout: base.njk
+ogType: article
+schemaType: BlogPosting
+---
+<section class="page-header">
+  <div class="container">
+    {% include "breadcrumbs.njk" %}
+    {% if category %}
+      <a class="section-eyebrow" href="/blog/category/{{ category | slugify }}/">{{ category }}</a>
+    {% endif %}
+    <h1>{{ title }}</h1>
+    {% if description %}<p class="section-lead">{{ description }}</p>{% endif %}
+    <p class="card__meta" style="margin-top:0.85rem; margin-bottom:0;">
+      By <strong>{{ author or site.founder }}</strong> •
+      Published <time datetime="{{ publishedDate | shortDate }}">{{ publishedDate | readableDate }}</time>
+      {% if updatedDate and updatedDate != publishedDate %}
+        • Updated <time datetime="{{ updatedDate | shortDate }}">{{ updatedDate | readableDate }}</time>
+      {% endif %}
+      • {{ content | readingTime }}
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container detail-layout">
+    <article>
+      {% if featuredImage %}
+      <div class="hero__media" style="margin-bottom:1.75rem;">
+        {% respImg featuredImage, imageAlt or title, "", true, "(max-width: 960px) 100vw, 760px" %}
+      </div>
+      {% endif %}
+
+      {% set tocItems = content | extractToc %}
+      {% if tocItems and tocItems.length > 1 %}
+      <nav class="toc-box" aria-label="Table of contents">
+        <strong>Table of Contents</strong>
+        <ul>
+          {% for h in tocItems %}
+          <li class="toc-item--h{{ h.level }}">
+            <a href="#{{ h.id }}">{{ h.text }}</a>
+          </li>
+          {% endfor %}
+        </ul>
+      </nav>
+      {% endif %}
+
+      <div class="prose">
+        {{ content | safe }}
+      </div>
+
+      {% if tags and tags.length %}
+      <div style="margin-top:1.75rem;">
+        <strong>Tags:</strong>
+        <div class="tag-list" style="margin-top:0.45rem;">
+          {% for tag in tags %}
+            <a class="tag" href="/blog/tag/{{ tag | slugify }}/">#{{ tag }}</a>
+          {% endfor %}
+        </div>
+      </div>
+      {% endif %}
+
+      {% set shareUrl = page.url | absoluteUrl(site.url) %}
+      <div class="panel" style="margin-top:1.75rem;">
+        <h3 style="margin-bottom:0.5rem;">Share this Guide</h3>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem;">
+          <a class="btn btn--sm btn--secondary" href="https://wa.me/?text={{ (title + ' ' + shareUrl) | urlencode }}" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a class="btn btn--sm btn--secondary" href="https://www.linkedin.com/sharing/share-offsite/?url={{ shareUrl | urlencode }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="btn btn--sm btn--secondary" href="https://twitter.com/intent/tweet?text={{ title | urlencode }}&amp;url={{ shareUrl | urlencode }}" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+          <a class="btn btn--sm btn--secondary" href="mailto:?subject={{ title | urlencode }}&amp;body={{ shareUrl | urlencode }}">Email</a>
+        </div>
+      </div>
+
+      {% set prevPost = collections.blogs | prevItem(page.url) %}
+      {% set nextPost = collections.blogs | nextItem(page.url) %}
+      {% if prevPost or nextPost %}
+      <nav class="pagination" aria-label="Post navigation">
+        <div>
+          {% if prevPost %}
+            <span class="card__meta" style="display:block; margin-bottom:0.2rem;">Newer Post</span>
+            <a href="{{ prevPost.url }}">← {{ prevPost.data.title }}</a>
+          {% endif %}
+        </div>
+        <div style="text-align:right;">
+          {% if nextPost %}
+            <span class="card__meta" style="display:block; margin-bottom:0.2rem;">Older Post</span>
+            <a href="{{ nextPost.url }}">{{ nextPost.data.title }} →</a>
+          {% endif %}
+        </div>
+      </nav>
+      {% endif %}
+    </article>
+
+    <aside class="detail-sidebar" aria-label="Blog Sidebar">
+      <div class="panel panel--white">
+        <h3>Author</h3>
+        <p style="margin-bottom:0.4rem;"><strong>{{ author or site.founder }}</strong></p>
+        <p style="font-size:0.9rem; color:var(--text-secondary); margin-bottom:0;">
+          Founder of {{ site.name }} in {{ site.address.display }}. Focuses on practical web platforms, technical SEO, IT infrastructure, and business skill training.
+        </p>
+      </div>
+      {% set enquiryType = "general" %}
+      {% include "enquiry-cta.njk" %}
+    </aside>
+  </div>
+</section>
+
+{% set relatedPosts = collections.blogs | relatedItems(page.url, category, tags, 3) %}
+{% if relatedPosts.length %}
+<section class="section section--light">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <span class="section-eyebrow">Keep Reading</span>
+        <h2>Related Articles</h2>
+      </div>
+    </div>
+    <div class="grid grid--3">
+      {% for item in relatedPosts %}
+        {% include "card.njk" %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}

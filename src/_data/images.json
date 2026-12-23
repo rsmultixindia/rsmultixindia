@@ -1,0 +1,352 @@
+{
+  "/images/about-rsmultixindia.jpg": {
+    "width": 1344,
+    "height": 756,
+    "fallback": "/images/about-rsmultixindia.jpg",
+    "webpSrcset": "/images/optimized/about-rsmultixindia-480w.webp 480w, /images/optimized/about-rsmultixindia-800w.webp 800w, /images/optimized/about-rsmultixindia.webp 1344w",
+    "avifSrcset": "/images/optimized/about-rsmultixindia-480w.avif 480w, /images/optimized/about-rsmultixindia-800w.avif 800w, /images/optimized/about-rsmultixindia.avif 1344w"
+  },
+  "/images/blog-business-digitization.jpg": {
+    "width": 1200,
+    "height": 675,
+    "fallback": "/images/blog-business-digitization.jpg",
+    "webpSrcset": "/images/optimized/blog-business-digitization-480w.webp 480w, /images/optimized/blog-business-digitization-800w.webp 800w, /images/optimized/blog-business-digitization.webp 1200w",
+    "avifSrcset": "/images/optimized/blog-business-digitization-480w.avif 480w, /images/optimized/blog-business-digitization-800w.avif 800w, /images/optimized/blog-business-digitization.avif 1200w"
+  },
+  "/images/blog-github-pages-architecture.jpg": {
+    "width": 1200,
+    "height": 675,
+    "fallback": "/images/blog-github-pages-architecture.jpg",
+    "webpSrcset": "/images/optimized/blog-github-pages-architecture-480w.webp 480w, /images/optimized/blog-github-pages-architecture-800w.webp 800w, /images/optimized/blog-github-pages-architecture.webp 1200w",
+    "avifSrcset": "/images/optimized/blog-github-pages-architecture-480w.avif 480w, /images/optimized/blog-github-pages-architecture-800w.avif 800w, /images/optimized/blog-github-pages-architecture.avif 1200w"
+  },
+  "/images/blog-insights-featured.jpg": {
+    "width": 1344,
+    "height": 756,
+    "fallback": "/images/blog-insights-featured.jpg",
+    "webpSrcset": "/images/optimized/blog-insights-featured-480w.webp 480w, /images/optimized/blog-insights-featured-800w.webp 800w, /images/optimized/blog-insights-featured.webp 1344w",
+    "avifSrcset": "/images/optimized/blog-insights-featured-480w.avif 480w, /images/optimized/blog-insights-featured-800w.avif 800w, /images/optimized/blog-insights-featured.avif 1344w"
+  },
+  "/images/blog-print-signage-buying.jpg": {
+    "width": 1200,
+    "height": 675,
+    "fallback": "/images/blog-print-signage-buying.jpg",
+    "webpSrcset": "/images/optimized/blog-print-signage-buying-480w.webp 480w, /images/optimized/blog-print-signage-buying-800w.webp 800w, /images/optimized/blog-print-signage-buying.webp 1200w",
+    "avifSrcset": "/images/optimized/blog-print-signage-buying-480w.avif 480w, /images/optimized/blog-print-signage-buying-800w.avif 800w, /images/optimized/blog-print-signage-buying.avif 1200w"
+  },
+  "/images/blog-seo-geo-aeo-ranchi.jpg": {
+    "width": 1200,
+    "height": 675,
+    "fallback": "/images/blog-seo-geo-aeo-ranchi.jpg",
+    "webpSrcset": "/images/optimized/blog-seo-geo-aeo-ranchi-480w.webp 480w, /images/optimized/blog-seo-geo-aeo-ranchi-800w.webp 800w, /images/optimized/blog-seo-geo-aeo-ranchi.webp 1200w",
+    "avifSrcset": "/images/optimized/blog-seo-geo-aeo-ranchi-480w.avif 480w, /images/optimized/blog-seo-geo-aeo-ranchi-800w.avif 800w, /images/optimized/blog-seo-geo-aeo-ranchi.avif 1200w"
+  },
+  "/images/career-design-marketing.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/career-design-marketing.jpg",
+    "webpSrcset": "/images/optimized/career-design-marketing-480w.webp 480w, /images/optimized/career-design-marketing.webp 800w",
+    "avifSrcset": "/images/optimized/career-design-marketing-480w.avif 480w, /images/optimized/career-design-marketing.avif 800w"
+  },
+  "/images/career-it-support-technician.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/career-it-support-technician.jpg",
+    "webpSrcset": "/images/optimized/career-it-support-technician-480w.webp 480w, /images/optimized/career-it-support-technician.webp 800w",
+    "avifSrcset": "/images/optimized/career-it-support-technician-480w.avif 480w, /images/optimized/career-it-support-technician.avif 800w"
+  },
+  "/images/career-opportunities.jpg": {
+    "width": 1152,
+    "height": 864,
+    "fallback": "/images/career-opportunities.jpg",
+    "webpSrcset": "/images/optimized/career-opportunities-480w.webp 480w, /images/optimized/career-opportunities-800w.webp 800w, /images/optimized/career-opportunities.webp 1152w",
+    "avifSrcset": "/images/optimized/career-opportunities-480w.avif 480w, /images/optimized/career-opportunities-800w.avif 800w, /images/optimized/career-opportunities.avif 1152w"
+  },
+  "/images/career-web-developer-intern.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/career-web-developer-intern.jpg",
+    "webpSrcset": "/images/optimized/career-web-developer-intern-480w.webp 480w, /images/optimized/career-web-developer-intern.webp 800w",
+    "avifSrcset": "/images/optimized/career-web-developer-intern-480w.avif 480w, /images/optimized/career-web-developer-intern.avif 800w"
+  },
+  "/images/contact-support-desk.jpg": {
+    "width": 1344,
+    "height": 756,
+    "fallback": "/images/contact-support-desk.jpg",
+    "webpSrcset": "/images/optimized/contact-support-desk-480w.webp 480w, /images/optimized/contact-support-desk-800w.webp 800w, /images/optimized/contact-support-desk.webp 1344w",
+    "avifSrcset": "/images/optimized/contact-support-desk-480w.avif 480w, /images/optimized/contact-support-desk-800w.avif 800w, /images/optimized/contact-support-desk.avif 1344w"
+  },
+  "/images/hero-rsmultixindia-banner.jpg": {
+    "width": 1344,
+    "height": 756,
+    "fallback": "/images/hero-rsmultixindia-banner.jpg",
+    "webpSrcset": "/images/optimized/hero-rsmultixindia-banner-480w.webp 480w, /images/optimized/hero-rsmultixindia-banner-800w.webp 800w, /images/optimized/hero-rsmultixindia-banner.webp 1344w",
+    "avifSrcset": "/images/optimized/hero-rsmultixindia-banner-480w.avif 480w, /images/optimized/hero-rsmultixindia-banner-800w.avif 800w, /images/optimized/hero-rsmultixindia-banner.avif 1344w"
+  },
+  "/images/og-rsmultixindia-social.jpg": {
+    "width": 1344,
+    "height": 756,
+    "fallback": "/images/og-rsmultixindia-social.jpg",
+    "webpSrcset": "/images/optimized/og-rsmultixindia-social-480w.webp 480w, /images/optimized/og-rsmultixindia-social-800w.webp 800w, /images/optimized/og-rsmultixindia-social.webp 1344w",
+    "avifSrcset": "/images/optimized/og-rsmultixindia-social-480w.avif 480w, /images/optimized/og-rsmultixindia-social-800w.avif 800w, /images/optimized/og-rsmultixindia-social.avif 1344w"
+  },
+  "/images/package-brand-identity.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/package-brand-identity.jpg",
+    "webpSrcset": "/images/optimized/package-brand-identity-480w.webp 480w, /images/optimized/package-brand-identity.webp 800w",
+    "avifSrcset": "/images/optimized/package-brand-identity-480w.avif 480w, /images/optimized/package-brand-identity.avif 800w"
+  },
+  "/images/package-business-solutions.jpg": {
+    "width": 1024,
+    "height": 1024,
+    "fallback": "/images/package-business-solutions.jpg",
+    "webpSrcset": "/images/optimized/package-business-solutions-480w.webp 480w, /images/optimized/package-business-solutions-800w.webp 800w, /images/optimized/package-business-solutions.webp 1024w",
+    "avifSrcset": "/images/optimized/package-business-solutions-480w.avif 480w, /images/optimized/package-business-solutions-800w.avif 800w, /images/optimized/package-business-solutions.avif 1024w"
+  },
+  "/images/package-ecommerce-store.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/package-ecommerce-store.jpg",
+    "webpSrcset": "/images/optimized/package-ecommerce-store-480w.webp 480w, /images/optimized/package-ecommerce-store.webp 800w",
+    "avifSrcset": "/images/optimized/package-ecommerce-store-480w.avif 480w, /images/optimized/package-ecommerce-store.avif 800w"
+  },
+  "/images/package-it-amc.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/package-it-amc.jpg",
+    "webpSrcset": "/images/optimized/package-it-amc-480w.webp 480w, /images/optimized/package-it-amc.webp 800w",
+    "avifSrcset": "/images/optimized/package-it-amc-480w.avif 480w, /images/optimized/package-it-amc.avif 800w"
+  },
+  "/images/package-marketing-suite.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/package-marketing-suite.jpg",
+    "webpSrcset": "/images/optimized/package-marketing-suite-480w.webp 480w, /images/optimized/package-marketing-suite.webp 800w",
+    "avifSrcset": "/images/optimized/package-marketing-suite-480w.avif 480w, /images/optimized/package-marketing-suite.avif 800w"
+  },
+  "/images/package-seo-growth.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/package-seo-growth.jpg",
+    "webpSrcset": "/images/optimized/package-seo-growth-480w.webp 480w, /images/optimized/package-seo-growth.webp 800w",
+    "avifSrcset": "/images/optimized/package-seo-growth-480w.avif 480w, /images/optimized/package-seo-growth.avif 800w"
+  },
+  "/images/package-training-cohort.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/package-training-cohort.jpg",
+    "webpSrcset": "/images/optimized/package-training-cohort-480w.webp 480w, /images/optimized/package-training-cohort.webp 800w",
+    "avifSrcset": "/images/optimized/package-training-cohort-480w.avif 480w, /images/optimized/package-training-cohort.avif 800w"
+  },
+  "/images/package-website-launch.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/package-website-launch.jpg",
+    "webpSrcset": "/images/optimized/package-website-launch-480w.webp 480w, /images/optimized/package-website-launch.webp 800w",
+    "avifSrcset": "/images/optimized/package-website-launch-480w.avif 480w, /images/optimized/package-website-launch.avif 800w"
+  },
+  "/images/product-accessories.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/product-accessories.jpg",
+    "webpSrcset": "/images/optimized/product-accessories-480w.webp 480w, /images/optimized/product-accessories.webp 800w",
+    "avifSrcset": "/images/optimized/product-accessories-480w.avif 480w, /images/optimized/product-accessories.avif 800w"
+  },
+  "/images/product-business-laptops.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/product-business-laptops.jpg",
+    "webpSrcset": "/images/optimized/product-business-laptops-480w.webp 480w, /images/optimized/product-business-laptops.webp 800w",
+    "avifSrcset": "/images/optimized/product-business-laptops-480w.avif 480w, /images/optimized/product-business-laptops.avif 800w"
+  },
+  "/images/product-cutting-plotters.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/product-cutting-plotters.jpg",
+    "webpSrcset": "/images/optimized/product-cutting-plotters-480w.webp 480w, /images/optimized/product-cutting-plotters.webp 800w",
+    "avifSrcset": "/images/optimized/product-cutting-plotters-480w.avif 480w, /images/optimized/product-cutting-plotters.avif 800w"
+  },
+  "/images/product-desktop-workstations.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/product-desktop-workstations.jpg",
+    "webpSrcset": "/images/optimized/product-desktop-workstations-480w.webp 480w, /images/optimized/product-desktop-workstations.webp 800w",
+    "avifSrcset": "/images/optimized/product-desktop-workstations-480w.avif 480w, /images/optimized/product-desktop-workstations.avif 800w"
+  },
+  "/images/product-it-hardware.jpg": {
+    "width": 1024,
+    "height": 1024,
+    "fallback": "/images/product-it-hardware.jpg",
+    "webpSrcset": "/images/optimized/product-it-hardware-480w.webp 480w, /images/optimized/product-it-hardware-800w.webp 800w, /images/optimized/product-it-hardware.webp 1024w",
+    "avifSrcset": "/images/optimized/product-it-hardware-480w.avif 480w, /images/optimized/product-it-hardware-800w.avif 800w, /images/optimized/product-it-hardware.avif 1024w"
+  },
+  "/images/product-networking.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/product-networking.jpg",
+    "webpSrcset": "/images/optimized/product-networking-480w.webp 480w, /images/optimized/product-networking.webp 800w",
+    "avifSrcset": "/images/optimized/product-networking-480w.avif 480w, /images/optimized/product-networking.avif 800w"
+  },
+  "/images/product-office-supplies.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/product-office-supplies.jpg",
+    "webpSrcset": "/images/optimized/product-office-supplies-480w.webp 480w, /images/optimized/product-office-supplies.webp 800w",
+    "avifSrcset": "/images/optimized/product-office-supplies-480w.avif 480w, /images/optimized/product-office-supplies.avif 800w"
+  },
+  "/images/product-printing-machines.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/product-printing-machines.jpg",
+    "webpSrcset": "/images/optimized/product-printing-machines-480w.webp 480w, /images/optimized/product-printing-machines.webp 800w",
+    "avifSrcset": "/images/optimized/product-printing-machines-480w.avif 480w, /images/optimized/product-printing-machines.avif 800w"
+  },
+  "/images/project-inventory-workflow.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/project-inventory-workflow.jpg",
+    "webpSrcset": "/images/optimized/project-inventory-workflow-480w.webp 480w, /images/optimized/project-inventory-workflow.webp 800w",
+    "avifSrcset": "/images/optimized/project-inventory-workflow-480w.avif 480w, /images/optimized/project-inventory-workflow.avif 800w"
+  },
+  "/images/project-local-seo-system.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/project-local-seo-system.jpg",
+    "webpSrcset": "/images/optimized/project-local-seo-system-480w.webp 480w, /images/optimized/project-local-seo-system.webp 800w",
+    "avifSrcset": "/images/optimized/project-local-seo-system-480w.avif 480w, /images/optimized/project-local-seo-system.avif 800w"
+  },
+  "/images/project-portfolio-showcase.jpg": {
+    "width": 1152,
+    "height": 864,
+    "fallback": "/images/project-portfolio-showcase.jpg",
+    "webpSrcset": "/images/optimized/project-portfolio-showcase-480w.webp 480w, /images/optimized/project-portfolio-showcase-800w.webp 800w, /images/optimized/project-portfolio-showcase.webp 1152w",
+    "avifSrcset": "/images/optimized/project-portfolio-showcase-480w.avif 480w, /images/optimized/project-portfolio-showcase-800w.avif 800w, /images/optimized/project-portfolio-showcase.avif 1152w"
+  },
+  "/images/project-signage-print-studio.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/project-signage-print-studio.jpg",
+    "webpSrcset": "/images/optimized/project-signage-print-studio-480w.webp 480w, /images/optimized/project-signage-print-studio.webp 800w",
+    "avifSrcset": "/images/optimized/project-signage-print-studio-480w.avif 480w, /images/optimized/project-signage-print-studio.avif 800w"
+  },
+  "/images/project-static-web-platform.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/project-static-web-platform.jpg",
+    "webpSrcset": "/images/optimized/project-static-web-platform-480w.webp 480w, /images/optimized/project-static-web-platform.webp 800w",
+    "avifSrcset": "/images/optimized/project-static-web-platform-480w.avif 480w, /images/optimized/project-static-web-platform.avif 800w"
+  },
+  "/images/service-digital-marketing.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/service-digital-marketing.jpg",
+    "webpSrcset": "/images/optimized/service-digital-marketing-480w.webp 480w, /images/optimized/service-digital-marketing.webp 800w",
+    "avifSrcset": "/images/optimized/service-digital-marketing-480w.avif 480w, /images/optimized/service-digital-marketing.avif 800w"
+  },
+  "/images/service-digital-solutions.jpg": {
+    "width": 1024,
+    "height": 1024,
+    "fallback": "/images/service-digital-solutions.jpg",
+    "webpSrcset": "/images/optimized/service-digital-solutions-480w.webp 480w, /images/optimized/service-digital-solutions-800w.webp 800w, /images/optimized/service-digital-solutions.webp 1024w",
+    "avifSrcset": "/images/optimized/service-digital-solutions-480w.avif 480w, /images/optimized/service-digital-solutions-800w.avif 800w, /images/optimized/service-digital-solutions.avif 1024w"
+  },
+  "/images/service-ecommerce.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/service-ecommerce.jpg",
+    "webpSrcset": "/images/optimized/service-ecommerce-480w.webp 480w, /images/optimized/service-ecommerce.webp 800w",
+    "avifSrcset": "/images/optimized/service-ecommerce-480w.avif 480w, /images/optimized/service-ecommerce.avif 800w"
+  },
+  "/images/service-graphic-branding.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/service-graphic-branding.jpg",
+    "webpSrcset": "/images/optimized/service-graphic-branding-480w.webp 480w, /images/optimized/service-graphic-branding.webp 800w",
+    "avifSrcset": "/images/optimized/service-graphic-branding-480w.avif 480w, /images/optimized/service-graphic-branding.avif 800w"
+  },
+  "/images/service-it-hardware-support.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/service-it-hardware-support.jpg",
+    "webpSrcset": "/images/optimized/service-it-hardware-support-480w.webp 480w, /images/optimized/service-it-hardware-support.webp 800w",
+    "avifSrcset": "/images/optimized/service-it-hardware-support-480w.avif 480w, /images/optimized/service-it-hardware-support.avif 800w"
+  },
+  "/images/service-mobile-apps.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/service-mobile-apps.jpg",
+    "webpSrcset": "/images/optimized/service-mobile-apps-480w.webp 480w, /images/optimized/service-mobile-apps.webp 800w",
+    "avifSrcset": "/images/optimized/service-mobile-apps-480w.avif 480w, /images/optimized/service-mobile-apps.avif 800w"
+  },
+  "/images/service-printing-signage.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/service-printing-signage.jpg",
+    "webpSrcset": "/images/optimized/service-printing-signage-480w.webp 480w, /images/optimized/service-printing-signage.webp 800w",
+    "avifSrcset": "/images/optimized/service-printing-signage-480w.avif 480w, /images/optimized/service-printing-signage.avif 800w"
+  },
+  "/images/service-seo-aeo.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/service-seo-aeo.jpg",
+    "webpSrcset": "/images/optimized/service-seo-aeo-480w.webp 480w, /images/optimized/service-seo-aeo.webp 800w",
+    "avifSrcset": "/images/optimized/service-seo-aeo-480w.avif 480w, /images/optimized/service-seo-aeo.avif 800w"
+  },
+  "/images/service-software-crm-erp.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/service-software-crm-erp.jpg",
+    "webpSrcset": "/images/optimized/service-software-crm-erp-480w.webp 480w, /images/optimized/service-software-crm-erp.webp 800w",
+    "avifSrcset": "/images/optimized/service-software-crm-erp-480w.avif 480w, /images/optimized/service-software-crm-erp.avif 800w"
+  },
+  "/images/service-website-development.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/service-website-development.jpg",
+    "webpSrcset": "/images/optimized/service-website-development-480w.webp 480w, /images/optimized/service-website-development.webp 800w",
+    "avifSrcset": "/images/optimized/service-website-development-480w.avif 480w, /images/optimized/service-website-development.avif 800w"
+  },
+  "/images/training-business-it.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/training-business-it.jpg",
+    "webpSrcset": "/images/optimized/training-business-it-480w.webp 480w, /images/optimized/training-business-it.webp 800w",
+    "avifSrcset": "/images/optimized/training-business-it-480w.avif 480w, /images/optimized/training-business-it.avif 800w"
+  },
+  "/images/training-digital-marketing-seo.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/training-digital-marketing-seo.jpg",
+    "webpSrcset": "/images/optimized/training-digital-marketing-seo-480w.webp 480w, /images/optimized/training-digital-marketing-seo.webp 800w",
+    "avifSrcset": "/images/optimized/training-digital-marketing-seo-480w.avif 480w, /images/optimized/training-digital-marketing-seo.avif 800w"
+  },
+  "/images/training-fundamentals-office.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/training-fundamentals-office.jpg",
+    "webpSrcset": "/images/optimized/training-fundamentals-office-480w.webp 480w, /images/optimized/training-fundamentals-office.webp 800w",
+    "avifSrcset": "/images/optimized/training-fundamentals-office-480w.avif 480w, /images/optimized/training-fundamentals-office.avif 800w"
+  },
+  "/images/training-graphic-multimedia.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/training-graphic-multimedia.jpg",
+    "webpSrcset": "/images/optimized/training-graphic-multimedia-480w.webp 480w, /images/optimized/training-graphic-multimedia.webp 800w",
+    "avifSrcset": "/images/optimized/training-graphic-multimedia-480w.avif 480w, /images/optimized/training-graphic-multimedia.avif 800w"
+  },
+  "/images/training-it-courses.jpg": {
+    "width": 1024,
+    "height": 1024,
+    "fallback": "/images/training-it-courses.jpg",
+    "webpSrcset": "/images/optimized/training-it-courses-480w.webp 480w, /images/optimized/training-it-courses-800w.webp 800w, /images/optimized/training-it-courses.webp 1024w",
+    "avifSrcset": "/images/optimized/training-it-courses-480w.avif 480w, /images/optimized/training-it-courses-800w.avif 800w, /images/optimized/training-it-courses.avif 1024w"
+  },
+  "/images/training-web-programming.jpg": {
+    "width": 800,
+    "height": 500,
+    "fallback": "/images/training-web-programming.jpg",
+    "webpSrcset": "/images/optimized/training-web-programming-480w.webp 480w, /images/optimized/training-web-programming.webp 800w",
+    "avifSrcset": "/images/optimized/training-web-programming-480w.avif 480w, /images/optimized/training-web-programming.avif 800w"
+  }
+}

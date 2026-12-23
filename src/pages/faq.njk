@@ -1,0 +1,38 @@
+---
+layout: base.njk
+title: Frequently Asked Questions
+seoTitle: FAQs — Services, Hardware, Training & Quotations | RSMultiXIndia
+seoDescription: Direct answers to common questions about RSMultiXIndia web development, custom software, IT hardware, printing machines, training batches, and support.
+emitFaqSchema: true
+breadcrumbs:
+  - label: Home
+    url: /
+  - label: FAQ
+    url: /faq/
+---
+
+<section class="page-header">
+  <div class="container">
+    {% include "breadcrumbs.njk" %}
+    <span class="section-eyebrow">Direct Answers</span>
+    <h1>Frequently Asked Questions</h1>
+    <p class="section-lead">Clear, factual answers covering our location, quotation process, static/web engineering, hardware availability, training tracks, and support.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container container--narrow">
+    <div class="faq-list">
+      {% for f in siteFaqs %}
+      <details class="faq-item" {% if loop.first %}open{% endif %}>
+        <summary>{{ f.question }}</summary>
+        <div class="faq-item__answer">{{ f.answer }}</div>
+      </details>
+      {% endfor %}
+    </div>
+    <div style="margin-top:2rem;">
+      {% set enquiryType = "general" %}
+      {% include "enquiry-cta.njk" %}
+    </div>
+  </div>
+</section>

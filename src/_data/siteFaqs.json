@@ -1,0 +1,32 @@
+[
+  {
+    "category": "General",
+    "question": "Where is RSMultiXIndia located and who does it serve?",
+    "answer": "RSMultiXIndia is based in Ratu, Ranchi, Jharkhand – 835222, India, founded by Ritesh Kumar Soni. We serve small businesses, retailers, institutes, consultants, startups, students, and professionals locally in Ranchi and across India."
+  },
+  {
+    "category": "Services & Quotations",
+    "question": "Why are custom prices not listed on every service or package card?",
+    "answer": "Every website, software module, hardware installation, and training cohort varies in scope, page count, integrations, and configuration. RSMultiXIndia publishes verified written quotations only after reviewing your exact requirements so there are no misleading estimates."
+  },
+  {
+    "category": "Web & SEO",
+    "question": "What technology does RSMultiXIndia use for fast, SEO-ready websites?",
+    "answer": "Depending on project needs, we build lightweight static HTML5/CSS3/Vanilla JS sites (such as Eleventy on GitHub Pages) or structured web applications focused on mobile-first responsiveness, clean URLs, Schema.org JSON-LD, and technical SEO."
+  },
+  {
+    "category": "IT Hardware & Printing",
+    "question": "How can I check current stock and specifications for computers, printers, or cutting plotters?",
+    "answer": "Contact us directly on WhatsApp (+91 70042 70485) or email rsmultixindia@gmail.com with your use case. We confirm current model availability, warranty terms, and technical specifications before order confirmation."
+  },
+  {
+    "category": "Training",
+    "question": "What training courses are available and how do I join a batch?",
+    "answer": "We offer practical tracks covering Computer Fundamentals, Office Applications, Accounting, Graphic Design, Multimedia, Web Development, Programming, Database Management, Digital Marketing, and SEO. Message +91 70042 70485 for current batch timings and mode."
+  },
+  {
+    "category": "Support",
+    "question": "Does RSMultiXIndia provide post-deployment technical support and AMC?",
+    "answer": "Yes. Under our 'We Support' pillar, we provide documented website maintenance, IT hardware troubleshooting, and annual maintenance support terms agreed in writing per engagement."
+  }
+]

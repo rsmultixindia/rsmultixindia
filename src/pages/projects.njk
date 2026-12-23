@@ -1,0 +1,34 @@
+---
+layout: base.njk
+title: Projects Portfolio
+seoTitle: Projects & Technical Architecture Portfolio | RSMultiXIndia
+seoDescription: Review RSMultiXIndia technical projects across static web platforms, inventory systems, local SEO/AEO engineering, and commercial printing setups.
+featuredImage: /images/project-portfolio-showcase.jpg
+imageAlt: RSMultiXIndia projects and engineering portfolio
+breadcrumbs:
+  - label: Home
+    url: /
+  - label: Projects
+    url: /projects/
+---
+
+<section class="page-header">
+  <div class="container">
+    {% include "breadcrumbs.njk" %}
+    <span class="section-eyebrow">Engineering &amp; Implementation</span>
+    <h1>Projects Portfolio</h1>
+    <p class="section-lead">Documented architectural builds and operational implementations without fabricated client claims.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="grid grid--2">
+      {% set cardDetailLabel = "View Case Study" %}
+      {% set cardEnquiryType = "service" %}
+      {% for item in collections.projects %}
+        {% include "card.njk" %}
+      {% endfor %}
+    </div>
+  </div>
+</section>

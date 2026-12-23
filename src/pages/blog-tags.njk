@@ -1,0 +1,43 @@
+---
+layout: base.njk
+pagination:
+  data: collections.blogTags
+  size: 1
+  alias: tagObj
+permalink: "/blog/tag/{{ tagObj.slug }}/index.html"
+eleventyComputed:
+  title: "Tag: #{{ tagObj.name }}"
+  seoTitle: "#{{ tagObj.name }} Articles — RSMultiXIndia Blog"
+  seoDescription: "Published RSMultiXIndia articles tagged with {{ tagObj.name }}."
+  breadcrumbs:
+    - label: Home
+      url: /
+    - label: Blog
+      url: /blog/
+    - label: "#{{ tagObj.name }}"
+      url: "/blog/tag/{{ tagObj.slug }}/"
+---
+
+<section class="page-header">
+  <div class="container">
+    {% include "breadcrumbs.njk" %}
+    <span class="section-eyebrow">Blog Tag</span>
+    <h1>#{{ tagObj.name }}</h1>
+    <p class="section-lead">{{ tagObj.posts.length }} published article(s) tagged with #{{ tagObj.name }}.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div style="margin-bottom:1.5rem;">
+      <a class="btn btn--secondary btn--sm" href="/blog/">← Back to Blog</a>
+    </div>
+    <div class="grid grid--3">
+      {% set cardDetailLabel = "Read Article" %}
+      {% set cardEnquiryType = "general" %}
+      {% for item in tagObj.posts %}
+        {% include "card.njk" %}
+      {% endfor %}
+    </div>
+  </div>
+</section>

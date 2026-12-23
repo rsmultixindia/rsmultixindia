@@ -1,0 +1,47 @@
+---
+layout: base.njk
+pagination:
+  data: collections.blogCategories
+  size: 1
+  alias: categoryObj
+permalink: "/blog/category/{{ categoryObj.slug }}/index.html"
+eleventyComputed:
+  title: "{{ categoryObj.name }} Articles"
+  seoTitle: "{{ categoryObj.name }} — RSMultiXIndia Blog"
+  seoDescription: "Published RSMultiXIndia articles and guides filed under {{ categoryObj.name }}."
+  breadcrumbs:
+    - label: Home
+      url: /
+    - label: Blog
+      url: /blog/
+    - label: "{{ categoryObj.name }}"
+      url: "/blog/category/{{ categoryObj.slug }}/"
+---
+
+<section class="page-header">
+  <div class="container">
+    {% include "breadcrumbs.njk" %}
+    <span class="section-eyebrow">Blog Category</span>
+    <h1>{{ categoryObj.name }}</h1>
+    <p class="section-lead">{{ categoryObj.posts.length }} published article(s) in this category.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="filter-bar">
+      <a class="chip" href="/blog/">← All Categories</a>
+      {% for cat in collections.blogCategories %}
+      <a class="chip {% if cat.slug == categoryObj.slug %}is-active{% endif %}" href="/blog/category/{{ cat.slug }}/">{{ cat.name }} ({{ cat.posts.length }})</a>
+      {% endfor %}
+    </div>
+
+    <div class="grid grid--3">
+      {% set cardDetailLabel = "Read Article" %}
+      {% set cardEnquiryType = "general" %}
+      {% for item in categoryObj.posts %}
+        {% include "card.njk" %}
+      {% endfor %}
+    </div>
+  </div>
+</section>

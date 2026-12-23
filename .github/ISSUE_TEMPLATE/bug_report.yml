@@ -1,0 +1,19 @@
+name: Bug Report
+description: Report a layout, navigation, search, or build issue.
+labels: ["bug"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Affected Page URL
+      placeholder: https://rsmultixindia.com/services/
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce

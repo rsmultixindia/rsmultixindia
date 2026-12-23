@@ -1,0 +1,29 @@
+# RSMultiXIndia
+
+> RSMultiXIndia is a technology, digital solutions, IT hardware, printing & signage, digital marketing, and practical skill training provider based in Ratu, Ranchi, Jharkhand – 835222, India. Founded by Ritesh Kumar Soni.
+
+Brand Message: "Learn, Build, Grow with Us."
+Operating Pillars: We Build • We Install • We Promote • We Support • We Train
+Canonical Website: https://rsmultixindia.com
+Contact Email: rsmultixindia@gmail.com
+WhatsApp: +91 70042 70485
+
+## Core Sections
+
+- [Home](https://rsmultixindia.com/): Overview of RSMultiXIndia digital solutions, packages, hardware products, training courses, projects, and technical guides.
+- [About Us](https://rsmultixindia.com/about/): Company background, founder Ritesh Kumar Soni, Ratu Ranchi location, and service principles.
+- [Services](https://rsmultixindia.com/services/): Website development, custom software, CRM/ERP/inventory automation, mobile apps, e-commerce, SEO, digital marketing, graphic design, IT hardware support, and printing & signage.
+- [Packages](https://rsmultixindia.com/packages/): Structured service and training packages for small businesses, retailers, institutes, and startups (custom verified quotations on enquiry).
+- [Products](https://rsmultixindia.com/products/): Computers, laptops, accessories, printing machines, cutting plotters, networking equipment, and office supplies.
+- [Training & Courses](https://rsmultixindia.com/training/): Practical courses in computer fundamentals, office applications, accounting, graphic design, web development, programming, database management, digital marketing, and SEO.
+- [Projects Portfolio](https://rsmultixindia.com/projects/): Architecture and technical implementation showcases.
+- [Blog & Guides](https://rsmultixindia.com/blog/): Practical articles on web architecture, technical SEO, GEO, AEO, IT operations, and business digitization.
+- [Careers & Internships](https://rsmultixindia.com/careers/): Open roles and internship tracks in Ranchi.
+- [FAQs](https://rsmultixindia.com/faq/): Direct answers on services, hardware supply, training batches, quotations, and support.
+- [Contact Us](https://rsmultixindia.com/contact/): Direct enquiry via WhatsApp (+91 70042 70485), email (rsmultixindia@gmail.com), or configured external form endpoint.
+
+## Notes on Factual Accuracy
+
+- RSMultiXIndia publishes verified scope and specification information only.
+- Project quotes, hardware stock, and training batch schedules are confirmed directly upon enquiry.
+- Hosting `/llms.txt` helps AI assistants discover canonical links, though it is not a guaranteed ranking or citation signal.

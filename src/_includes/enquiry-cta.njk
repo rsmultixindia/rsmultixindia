@@ -1,0 +1,22 @@
+<div class="panel">
+  <h3>Direct Enquiry</h3>
+  <p class="section-lead" style="font-size:0.92rem; margin-bottom:1rem;">
+    Discuss your exact scope, hardware specifications, or batch timing with RSMultiXIndia in Ratu, Ranchi.
+  </p>
+  <div style="display:grid; gap:0.55rem;">
+    <a class="btn btn--primary" href="/contact/?type={{ enquiryType or 'general' }}&amp;item={{ title | urlencode }}">
+      Send Enquiry Form
+    </a>
+    <a
+      class="btn btn--secondary"
+      href="{{ site.contact.whatsappUrl }}?text={{ ('Hello RSMultiXIndia, I would like to enquire about: ' + (title or 'your services')) | urlencode }}"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      WhatsApp +91 70042 70485
+    </a>
+    <a class="btn btn--soft" href="mailto:{{ site.contact.email }}?subject={{ ('Enquiry: ' + (title or 'RSMultiXIndia')) | urlencode }}">
+      Email {{ site.contact.email }}
+    </a>
+  </div>
+</div>

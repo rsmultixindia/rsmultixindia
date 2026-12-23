@@ -1,0 +1,26 @@
+{
+  "name": "RSMultiXIndia",
+  "short_name": "RSMultiXIndia",
+  "description": "Learn, Build, Grow with Us. Digital Solutions, Website & Software Development, IT Products, Printing & Signage, SEO, and Practical Training in Ranchi, India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#2563EB",
+  "icons": [
+    {
+      "src": "/favicon/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/brand/icon-rsmultixindia.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

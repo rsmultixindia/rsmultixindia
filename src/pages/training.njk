@@ -1,0 +1,34 @@
+---
+layout: base.njk
+title: Training & Courses
+seoTitle: Practical IT, Design, Web & Digital Marketing Training | RSMultiXIndia
+seoDescription: Explore hands-on RSMultiXIndia courses in Computer Fundamentals, Office, Accounting, Graphic Design, Web Development, Programming, Database, Digital Marketing, and SEO.
+featuredImage: /images/training-it-courses.jpg
+imageAlt: RSMultiXIndia practical IT and digital skill training programs
+breadcrumbs:
+  - label: Home
+    url: /
+  - label: Training
+    url: /training/
+---
+
+<section class="page-header">
+  <div class="container">
+    {% include "breadcrumbs.njk" %}
+    <span class="section-eyebrow">We Train • Practical Skill Tracks</span>
+    <h1>Training &amp; Courses</h1>
+    <p class="section-lead">Structured, project-oriented training tracks for students, job seekers, entrepreneurs, and office staff. Batch timings, duration, and fees are shared transparently upon direct enquiry.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="grid grid--3">
+      {% set cardDetailLabel = "Course Syllabus" %}
+      {% set cardEnquiryType = "training" %}
+      {% for item in collections.training %}
+        {% include "card.njk" %}
+      {% endfor %}
+    </div>
+  </div>
+</section>

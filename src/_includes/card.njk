@@ -1,0 +1,26 @@
+{% set d = item.data %}
+<article class="card" data-category="{{ (d.category or 'General') | slugify }}{% if d.tags %}{% for t in d.tags %}|{{ t | slugify }}{% endfor %}{% endif %}">
+  <a class="card__media" href="{{ item.url }}" tabindex="-1" aria-hidden="true">
+    {% respImg d.featuredImage, d.imageAlt or d.title, "", false, "(max-width: 640px) 100vw, 380px" %}
+  </a>
+  <div class="card__body">
+    {% if d.category %}
+      <span class="card__badge">{{ d.category }}</span>
+    {% endif %}
+    <h3 class="card__title">
+      <a href="{{ item.url }}">{{ d.title }}</a>
+    </h3>
+    <p class="card__desc">{{ d.description }}</p>
+    {% if d.publishedDate %}
+      <p class="card__meta">{{ d.publishedDate | readableDate }}</p>
+    {% elif d.pricingNote %}
+      <p class="card__meta">{{ d.pricingNote }}</p>
+    {% elif d.mode %}
+      <p class="card__meta">{{ d.mode }}</p>
+    {% endif %}
+    <div class="card__actions">
+      <a class="btn btn--sm btn--primary" href="{{ item.url }}">{{ cardDetailLabel or "View Details" }}</a>
+      <a class="btn btn--sm btn--soft" href="/contact/?type={{ cardEnquiryType or 'general' }}&amp;item={{ d.title | urlencode }}">Enquire</a>
+    </div>
+  </div>
+</article>

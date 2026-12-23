@@ -1,0 +1,42 @@
+---
+layout: base.njk
+title: IT & Printing Products Catalog
+seoTitle: Computers, Printers, Cutting Plotters & IT Hardware | RSMultiXIndia
+seoDescription: Browse RSMultiXIndia IT hardware and printing product categories including desktops, laptops, accessories, printing machines, cutting plotters, networking, and supplies.
+featuredImage: /images/product-it-hardware.jpg
+imageAlt: RSMultiXIndia IT hardware, computers, printers, and cutting plotters catalog
+breadcrumbs:
+  - label: Home
+    url: /
+  - label: Products
+    url: /products/
+---
+
+<section class="page-header">
+  <div class="container">
+    {% include "breadcrumbs.njk" %}
+    <span class="section-eyebrow">We Install • Hardware &amp; Supplies</span>
+    <h1>IT &amp; Printing Products</h1>
+    <p class="section-lead">Business workstations, laptops, accessories, printers, vinyl cutting plotters, networking hardware, and printing consumables. Current stock, pricing, and model specifications are confirmed directly upon enquiry.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="filter-bar" role="group" data-filter-group="#products-grid" aria-label="Filter products by category">
+      <button class="chip" type="button" data-filter-value="all" aria-pressed="true">All Products</button>
+      <button class="chip" type="button" data-filter-value="computers-and-laptops" aria-pressed="false">Computers &amp; Laptops</button>
+      <button class="chip" type="button" data-filter-value="printing-and-plotters" aria-pressed="false">Printers &amp; Plotters</button>
+      <button class="chip" type="button" data-filter-value="networking-and-accessories" aria-pressed="false">Networking &amp; Gear</button>
+    </div>
+
+    <div id="products-grid" class="grid grid--3">
+      {% set cardDetailLabel = "View Specs" %}
+      {% set cardEnquiryType = "product" %}
+      {% for item in collections.products %}
+        {% include "card.njk" %}
+      {% endfor %}
+    </div>
+    <p class="notice notice--info" data-filter-empty hidden>No products match the selected filter.</p>
+  </div>
+</section>

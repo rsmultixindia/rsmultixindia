@@ -1,0 +1,78 @@
+---
+layout: base.njk
+title: Blog & Technical Guides
+seoTitle: Blog — Web Architecture, SEO, GEO, AEO & Business IT | RSMultiXIndia
+seoDescription: Practical articles and checklists on static web platforms, technical SEO, AI search optimization (GEO/AEO), CRM/billing workflows, and printing hardware.
+featuredImage: /images/blog-insights-featured.jpg
+imageAlt: RSMultiXIndia Blog and Technical Guides
+pagination:
+  data: collections.blogs
+  size: 6
+  alias: posts
+permalink: "/blog/{% if pagination.pageNumber > 0 %}page/{{ pagination.pageNumber + 1 }}/{% endif %}index.html"
+breadcrumbs:
+  - label: Home
+    url: /
+  - label: Blog
+    url: /blog/
+---
+
+<section class="page-header">
+  <div class="container">
+    {% include "breadcrumbs.njk" %}
+    <span class="section-eyebrow">Insights &amp; Guides</span>
+    <h1>Blog &amp; Technical Guides</h1>
+    <p class="section-lead">Practical engineering, technical SEO, AI search readiness (GEO/AEO), and business IT guides published from our Ratu, Ranchi practice.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    {% if collections.blogCategories.length %}
+    <div style="margin-bottom:1.5rem;">
+      <strong style="display:block; margin-bottom:0.5rem; font-size:0.9rem;">Browse by Category:</strong>
+      <div class="filter-bar" style="margin-bottom:0;">
+        <a class="chip is-active" href="/blog/">All Articles ({{ collections.blogs.length }})</a>
+        {% for cat in collections.blogCategories %}
+        <a class="chip" href="/blog/category/{{ cat.slug }}/">{{ cat.name }} ({{ cat.posts.length }})</a>
+        {% endfor %}
+      </div>
+    </div>
+    {% endif %}
+
+    <div class="grid grid--3">
+      {% set cardDetailLabel = "Read Article" %}
+      {% set cardEnquiryType = "general" %}
+      {% for item in posts %}
+        {% include "card.njk" %}
+      {% endfor %}
+    </div>
+
+    {% if pagination.pages.length > 1 %}
+    <nav class="pagination" aria-label="Blog pagination">
+      <div>
+        {% if pagination.href.previous %}
+          <a class="btn btn--secondary btn--sm" href="{{ pagination.href.previous }}">← Previous Page</a>
+        {% endif %}
+      </div>
+      <span class="card__meta" style="margin:0;">Page {{ pagination.pageNumber + 1 }} of {{ pagination.pages.length }}</span>
+      <div>
+        {% if pagination.href.next %}
+          <a class="btn btn--secondary btn--sm" href="{{ pagination.href.next }}">Next Page →</a>
+        {% endif %}
+      </div>
+    </nav>
+    {% endif %}
+
+    {% if collections.blogTags.length %}
+    <div style="margin-top:2.5rem; padding-top:1.5rem; border-top:1px solid var(--border-color);">
+      <h2 style="font-size:1.15rem;">Explore by Tag</h2>
+      <div class="tag-list">
+        {% for tag in collections.blogTags %}
+        <a class="tag" href="/blog/tag/{{ tag.slug }}/">#{{ tag.name }} ({{ tag.posts.length }})</a>
+        {% endfor %}
+      </div>
+    </div>
+    {% endif %}
+  </div>
+</section>

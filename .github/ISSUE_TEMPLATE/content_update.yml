@@ -1,0 +1,25 @@
+name: Content Update
+description: Request or track a new service, product, course, blog post, or career listing.
+labels: ["content-update"]
+body:
+  - type: dropdown
+    id: module
+    attributes:
+      label: Content Module
+      options:
+        - Services
+        - Packages
+        - Products
+        - Training
+        - Projects
+        - Blog
+        - Careers
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Verified Content Details
+      description: Provide only verified specifications, scope, and descriptions.
+    validations:
+      required: true
